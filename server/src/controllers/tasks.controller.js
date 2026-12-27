@@ -1,3 +1,4 @@
+
 import {
   getAllTasks,
   getTaskById,
@@ -21,7 +22,7 @@ function validateTask(data) {
     return "All fields are required";
   }
 
-  if (!["Low", "Medium", "High"].includes(priority)) {
+  if (!priorities.includes(priority)) {
     return "Invalid priority";
   }
 
@@ -75,9 +76,7 @@ export function addTask(req, res) {
   const error = validateTask(req.body);
 
   if (error) {
-    return res.status(400).json({
-      message: error
-    });
+    return res.status(400).json({ message: error });
   }
 
   const task = createTask(req.body);
@@ -92,9 +91,7 @@ export function editTask(req, res) {
   const error = validateTask(req.body);
 
   if (error) {
-    return res.status(400).json({
-      message: error
-    });
+    return res.status(400).json({ message: error });
   }
 
   const task = updateTask(req.params.id, req.body);
