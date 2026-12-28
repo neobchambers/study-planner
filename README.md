@@ -8,8 +8,8 @@ The application provides a REST API built with Node.js and Express 5, and a fron
 
 ### Team Members
 
-- **[Nazym]** – Model, Controller, ID validation middleware, and testing.
-- **[Yerkezhan]** – Express application setup, routing, logging middleware, and error handling.
+- **Nazym** – Model, Controller, ID validation middleware, and testing.
+- **Yerkezhan** – Express application setup, routing, logging middleware, and error handling.
 
 ---
 
@@ -35,7 +35,7 @@ npm -v
 Clone the repository:
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/neobchambers/study-planner
 ```
 
 Navigate to the server directory:
@@ -67,10 +67,6 @@ Open the application in your browser:
 ```text
 http://localhost:3000
 ```
-
-**Note:** The application uses an in-memory JavaScript array for data storage. Tasks are reset when the server restarts.
-
----
 
 ## 3. API Endpoints
 
@@ -233,7 +229,3 @@ HTTP Status: `201 Created`
 - Validate task IDs and input data.
 - Log incoming HTTP requests.
 - Handle errors and invalid routes.
-
----
-
-**Study Planner – Stay organized, stay focused, and achieve your academic goals!**
